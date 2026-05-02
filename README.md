@@ -1,16 +1,39 @@
-# React + Vite
+# 🏢 CoWork - Modern Coworking Space Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)](https://www.framer.com/motion/)
 
-Currently, two official plugins are available:
+A premium, fully responsive landing page for a modern Coworking Space. Built with a **Mobile-First** approach and smooth animations to provide the best user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **🎯 Responsive Design**: Fully optimized for Mobile, Tablet, and Desktop screens.
+- **🎭 Smooth Animations**: Powered by `Framer Motion` for scroll reveals and interactive elements.
+- **📱 Modern UI**: Designed with a focus on typography, white space, and visual hierarchy.
+- **⚡ High Performance**: Lightweight components and optimized asset loading.
+- **🗺️ Interactive Sections**:
+  - Dynamic Hero Section with floating cards.
+  - Space showcasing with hover zoom effects.
+  - Step-by-step process timeline.
+  - Interactive FAQ Accordion.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend**: React.js
+- **Styling**: Tailwind CSS
+- **Icons**: Lucide React
+- **Animations**: Framer Motion
+- **Build Tool**: Vite / Create React App
+
+---
+
+created by walid abdessalem
+
+<div align="center">
+  <img src="./public/CoWork.png" alt="CoWork Preview" width="100%" style="border-radius: 20px; shadow: 10px 10px 5px #ccc;">
+</div>

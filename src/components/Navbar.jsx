@@ -37,7 +37,7 @@ const Navbar = () => {
           {/* Logo */}
           <div className="flex-shrink-0 flex items-center">
             <span className="text-2xl font-bold text-[#064E3B] tracking-tight">
-              CoWork.
+              CoWorking
             </span>
           </div>
 
